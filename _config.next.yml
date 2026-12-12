@@ -1,0 +1,168 @@
+# NexT Theme Alternate Config
+# 详细文档：https://theme-next.js.org/docs/getting-started/
+
+# ---------------------------------------------------------------
+# 风格方案
+# ---------------------------------------------------------------
+# 可选：Muse | Mist | Pisces | Gemini
+scheme: Pisces
+
+# ---------------------------------------------------------------
+# 站点信息
+# ---------------------------------------------------------------
+# favicon:
+#   small: /images/favicon-16x16-next.png
+#   medium: /images/favicon-32x32-next.png
+#   apple_touch_icon: /images/apple-touch-icon-next.png
+#   safari_pinned_tab: /images/logo.svg
+
+creative_commons:
+  license: by-nc-sa
+  size: small
+  sidebar: false
+  post: false
+  language: deed.zh
+
+# ---------------------------------------------------------------
+# 菜单设置
+# ---------------------------------------------------------------
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  tags: /tags/ || fa fa-tags
+  #categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+
+menu_settings:
+  icons: true
+  badges: false
+
+# ---------------------------------------------------------------
+# 侧边栏设置
+# ---------------------------------------------------------------
+sidebar:
+  position: left
+  width_expanded: 320
+  width_dual_column: 240
+  display: post
+  padding: 18
+  offset: 12
+
+# 头像设置
+# avatar:
+#   url: /images/avatar.gif
+#   rounded: false
+#   rotated: false
+
+site_state: true
+
+# 社交链接
+social:
+  GitHub: https://github.com/zekshawn || fab fa-github
+  E-Mail: mailto:zekshawn@gmail.com || fa fa-envelope
+
+social_icons:
+  enable: true
+  icons_only: false
+  transition: false
+
+# 文章目录
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 6
+
+# ---------------------------------------------------------------
+# 页脚设置
+# ---------------------------------------------------------------
+footer:
+  icon:
+    name: fa fa-heart
+    animated: false
+    color: "#ff0000"
+  powered: true
+
+# ---------------------------------------------------------------
+# 文章设置
+# ---------------------------------------------------------------
+excerpt_description: true
+read_more_btn: true
+
+post_meta:
+  item_text: true
+  created_at: true
+  updated_at:
+    enable: true
+    another_day: true
+  categories: true
+
+tag_icon: false
+post_navigation: left
+
+# ---------------------------------------------------------------
+# 代码块设置
+# ---------------------------------------------------------------
+codeblock:
+  theme:
+    light: default
+    dark: stackoverflow-dark
+  copy_button:
+    enable: true
+    style: mac
+
+# ---------------------------------------------------------------
+# 回到顶部
+# ---------------------------------------------------------------
+back2top:
+  enable: true
+  sidebar: false
+  scrollpercent: false
+
+# ---------------------------------------------------------------
+# 动画效果
+# ---------------------------------------------------------------
+motion:
+  enable: true
+  transition:
+    menu_item: fadeInDown
+    post_block: fadeIn
+    post_header: fadeInDown
+    post_body: fadeInDown
+    coll_header: fadeInLeft
+    sidebar: fadeInUp
+
+# ---------------------------------------------------------------
+# 自定义文件（比如网站运行时间脚本）
+# ---------------------------------------------------------------
+# custom_file_path:
+#   footer: source/_data/footer.njk
+
+# ---------------------------------------------------------------
+# CDN 设置
+# ---------------------------------------------------------------
+# vendors:
+#   internal: local
+#   plugins: cdnjs
+
+
+# _config.next.yml
+comments:
+  active: giscus # 激活 giscus 评论
+
+giscus:
+  enable: true
+  repo: zekshawn/zekshawn.github.io
+  repo_id: R_kgDOWOMmdg
+  category: Announcements
+  category_id: DIC_kwDOWOMmds4DNRuo
+  mapping: pathname
+  lang: zh-CN
+  crossorigin: anonymous
+  strict: 0
+  reactions_enabled: 1
+  emit_metadata: 0
+  input_position: top
+  theme: preferred_color_scheme
+  loading: lazy
